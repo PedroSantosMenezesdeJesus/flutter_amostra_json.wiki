@@ -10,6 +10,11 @@
 
 ---
 
+## Classes, atributos e métodos
+- Usamos o readJson para pegar informações do arquivo json e mandar para uma lista, lista essa que usa a classe Jogo, assim adaptando as informações para que o listView.builder crie uma liste, retorne o Card, que usa um ListTile, que mostra as informações e quando é clicado ativa um Navigator, que manda para a segunda tela
+
+---
+
 ##  principais widgets usados para montar a interface no Flutter:
 
 | Widget             | Função                                                        |
