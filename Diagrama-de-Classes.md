@@ -1,4 +1,4 @@
-##diagrama de classes
+## diagrama de classes
 
 O diagrama de classes mostra como vai funcionar o aplicativo de jogos do projeto. Nele temos a classe jogo que representa o nosso projeto.
 
