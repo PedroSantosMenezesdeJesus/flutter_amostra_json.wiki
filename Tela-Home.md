@@ -4,7 +4,7 @@
 
 ## função
 
-- Essa é a primeira tela do app, onde o usuário encontra uma **lista de jogos**. dando para **navegar entre os cards** e, ao tocar em algum deles, o app leva para uma nova tela com **detalhes daquele jogo**: trailer, descrição, imagens...
+- Essa é a primeira tela do app, onde o usuário encontra uma **lista de jogos**. dando para **navegar entre os cards** e ao tocar em algum deles, o app leva para uma nova tela com **detalhes daquele jogo**: trailer, descrição, imagens...
 
 <img width="712" height="973" alt="image" src="https://github.com/user-attachments/assets/d294922c-7cb4-46c2-b7f8-e59de40f6747" />
 
