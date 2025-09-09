@@ -7,7 +7,7 @@ O diagrama de classes mostra como vai funcionar o aplicativo de jogos do projeto
 Como atributos temos:
 
 - Nome que é a string e guarda o nome do jogo
-- Empresa que é string e guarda o a empresa ou produtora responsável pelo jogo
+- Empresa que é string e guarda a empresa ou produtora responsável pelo jogo
 - Genero que é string e guarda os generos do jogo apresentado
 - Sinopse que é string e guarda o texto resumo do jogo
 - Trailer que é string e guarda um link que leva para o trailer do jogo
