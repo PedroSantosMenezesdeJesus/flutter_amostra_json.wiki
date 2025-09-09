@@ -1,4 +1,4 @@
-#tela exteriores 
+# tela exteriores 
 ---
 
 -Ao clicar em um botão na tela secundária o usuário é movido para paginas externas que mostram o trailer e o site que o filme está disponível como na imagem abaixo:
