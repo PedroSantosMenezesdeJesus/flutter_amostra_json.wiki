@@ -1,4 +1,4 @@
-# tela secondaria (descrição)
+# tela secundária(descrição)
 ---
 
 <img width="725" height="890" alt="image" src="https://github.com/user-attachments/assets/f42bea7d-48ac-4c91-a968-35c235380514" />
